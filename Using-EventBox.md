@@ -27,10 +27,6 @@ After importing the .sql file, Copy the Eventbox directory and paste it in your 
 	- if you use WAMP (go to C:\wamp\www)
 	- if you use XAMPP (go to C:\xamp\htdocs)
 
-Copy the files gound in src directory and paste it in EventBox folder.
-
-Root the url of EventBox in your browser
-
-	   localhost/Eventbox/
+Then type localhost/Eventbox/ in your browser's search bar  
 
 HAPPY EVENTBOX-ing!
